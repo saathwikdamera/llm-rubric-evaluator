@@ -1,0 +1,5 @@
+{
+  "What is overfitting in machine learning?": "Overfitting occurs when a model learns noise and fails to generalize.",
+  "What is bias in machine learning?": "Bias is systematic error caused by incorrect model assumptions.",
+  "Explain cross-validation.": "Cross-validation evaluates models by training on subsets and testing on remaining data."
+}

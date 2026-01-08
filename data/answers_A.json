@@ -1,0 +1,5 @@
+{
+  "What is overfitting in machine learning?": "Overfitting is when a model memorizes training data.",
+  "What is bias in machine learning?": "Bias is error due to wrong assumptions.",
+  "Explain cross-validation.": "Cross-validation splits data into folds."
+}
